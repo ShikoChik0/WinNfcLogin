@@ -1,0 +1,40 @@
+﻿name: Build and Release
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build binaries
+        shell: pwsh
+        run: .\scripts\build.ps1
+
+      - name: Package release ZIP
+        shell: pwsh
+        run: Compress-Archive -Path .\dist\* -DestinationPath .\WinNfcLogin-x64.zip -Force
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: WinNfcLogin-x64
+          path: WinNfcLogin-x64.zip
+
+      - name: Publish GitHub Release on version tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: pwsh
+        run: |
+          $tag = "${{ github.ref_name }}"
+          gh release create $tag .\WinNfcLogin-x64.zip --title "WinNfcLogin $tag" --generate-notes

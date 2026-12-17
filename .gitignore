@@ -1,0 +1,18 @@
+# NEVER commit personal credentials, SID, UIDs, or logs
+cred.dat
+sid.txt
+uids.txt
+ui.ini
+*.log
+
+# Build outputs
+dist/
+build_tmp/
+*.dll
+*.exe
+*.obj
+*.lib
+*.exp
+*.pdb
+*.zip
+*.old*

@@ -1,0 +1,9 @@
+[Overlay]
+; Fallback vertical position (% from top) if UI Automation tracking is unavailable
+YPercent=51
+; Fine vertical offset in pixels (+ down, - up) without recompiling
+YOffsetPx=0
+; Overlay icon size in percent (default 100)
+ScalePercent=100
+; Background color for the Sign-in options tile icon (hex RGB)
+LogoBgHex=2E2E32

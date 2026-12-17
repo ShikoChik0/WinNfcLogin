@@ -1,0 +1,2 @@
+# One static NFC card UID per line (format: XX:XX:XX:XX)
+# Run NfcEnroll.exe as Administrator to add cards automatically.
