@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # WinNfcLogin
 
@@ -147,6 +147,26 @@ UID-based NFC cards (such as MIFARE Classic 1K) can be cloned with specialized h
 
 Run `.\uninstall.ps1` in PowerShell as Administrator to cleanly unregister the Credential Provider, remove `NfcLocker` autostart, and optionally delete `C:\ProgramData\NfcLogin`.
 
-## License
+---
 
-Licensed under the [MIT License](LICENSE).
+## 🤝 Feedback, Bug Reports & Contributions
+
+Found an edge case, reader compatibility quirk, or have an idea for a new lock screen animation?
+
+- 🐛 [Report a Bug](https://github.com/shikochik0/WinNfcLogin/issues/new?template=bug_report.md)
+- 💡 [Feature Requests & Discussions](https://github.com/shikochik0/WinNfcLogin/issues)
+- 🌍 **Contributions Welcome:** Pull requests are warmly appreciated — including NFC reader fixes, new overlay animations inside `src/NfcLogonProvider.cpp`, or installer improvements.
+
+---
+
+## 🛠️ Tech Stack, Developer & Support
+
+- **Built With:** C++ (Win32 COM) · C# (.NET 4) · WinSCard (PC/SC) · UI Automation · Windows DPAPI · PowerShell
+- **Developer:** [nekos dev](https://nekos.my.id) — built by [Shiko](https://github.com/shikochik0)
+- **Support the Project:** If WinNfcLogin makes unlocking your laptop effortless, consider giving the repo a ⭐ on GitHub or buying me a coffee!
+
+[![Buy Me A Coffee](https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/shikochikom)
+
+## 📄 License
+
+Released under the **MIT License**. See [`LICENSE`](LICENSE) for details.
